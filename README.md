@@ -1,5 +1,7 @@
 # Do Roteiro ao Vídeo
 
+![Do Roteiro ao Vídeo](assets/banner.svg)
+
 Pipeline multiagente para transformar roteiros em planos de produção e vídeos editados.
 
 > **Status:** estrutura inicial e desenho do projeto em desenvolvimento. Este repositório ainda não deve ser tratado como ferramenta pronta para produção.
