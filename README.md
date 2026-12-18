@@ -2,6 +2,8 @@
 
 ![Do Roteiro ao Vídeo](assets/banner.svg)
 
+<p align="center"><img src="assets/logo.svg" alt="Logotipo Do Roteiro ao Vídeo" width="120"></p>
+
 Transforma um roteiro em texto em storyboard, legendas com tempos calculados e um vídeo-rascunho de slides — para revisar ritmo e texto antes de gravar de verdade.
 
 > **Status:** MVP funcional testado em 2026-12-17. Gera storyboard, `.srt` e MP4 de verdade com Python + ffmpeg, mas o vídeo é um rascunho de slides silenciosos — leia os limites honestos abaixo.
