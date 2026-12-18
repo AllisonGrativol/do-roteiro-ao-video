@@ -1,0 +1,10 @@
+Cena 1: Abertura
+[tela: Meu primeiro vídeo]
+Hoje eu vou mostrar como transformei um roteiro em vídeo usando só Python e ffmpeg no meu computador.
+
+Cena 2: O código
+[visual: Gravação da tela do terminal]
+O programa lê o roteiro, divide em cenas e calcula quanto tempo cada narração leva para ser lida.
+
+Cena 3: Fechamento
+No final ele gera as legendas e monta um rascunho do vídeo para eu revisar o ritmo antes de gravar de verdade.

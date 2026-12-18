@@ -1,8 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#232526"/><stop offset="1" stop-color="#414345"/></linearGradient></defs>
-<rect width="1200" height="320" fill="url(#g)"/>
-<circle cx="1050" cy="60" r="140" fill="#ffffff" opacity="0.08"/><circle cx="1120" cy="280" r="90" fill="#ffffff" opacity="0.06"/>
-<text x="70" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Do Roteiro ao Vídeo</text>
-<text x="72" y="205" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#dbeafe">ALLISON GRATIVOL · projeto educacional em desenvolvimento</text>
-<rect x="72" y="235" width="180" height="6" rx="3" fill="#38bdf8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Do Roteiro ao Vídeo — MVP funcional">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b1055"/>
+      <stop offset="1" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <circle cx="90" cy="310" r="130" fill="#ffffff" opacity="0.06"/>
+  <circle cx="1150" cy="30" r="110" fill="#ffffff" opacity="0.07"/>
+
+  <!-- selo -->
+  <rect x="70" y="46" width="212" height="38" rx="19" fill="#22c55e"/>
+  <text x="176" y="71" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="700" fill="#052e16">MVP FUNCIONAL</text>
+
+  <text x="70" y="152" font-family="sans-serif" font-size="56" font-weight="700" fill="#ffffff">Do Roteiro ao Vídeo</text>
+  <text x="72" y="198" font-family="sans-serif" font-size="25" fill="#fed7aa">Roteiro em texto vira storyboard, legendas e MP4-rascunho</text>
+  <text x="72" y="234" font-family="sans-serif" font-size="19" fill="#ffedd5" opacity="0.9">ALLISON GRATIVOL · Python + ffmpeg · tempos calculados cena a cena</text>
+
+  <!-- fluxo: roteiro -> storyboard -> vídeo -->
+  <g font-family="sans-serif" font-size="17" font-weight="700" fill="#ffffff">
+    <rect x="70" y="260" width="150" height="38" rx="9" fill="#ffffff" opacity="0.16"/>
+    <text x="145" y="285" text-anchor="middle">ROTEIRO</text>
+    <polygon points="232,272 252,279 232,286" fill="#fdba74"/>
+    <rect x="264" y="260" width="180" height="38" rx="9" fill="#ffffff" opacity="0.16"/>
+    <text x="354" y="285" text-anchor="middle">STORYBOARD</text>
+    <polygon points="456,272 476,279 456,286" fill="#fdba74"/>
+    <rect x="488" y="260" width="150" height="38" rx="9" fill="#ffffff" opacity="0.16"/>
+    <text x="563" y="285" text-anchor="middle">LEGENDAS</text>
+    <polygon points="650,272 670,279 650,286" fill="#fdba74"/>
+    <rect x="682" y="260" width="110" height="38" rx="9" fill="#f97316"/>
+    <text x="737" y="285" text-anchor="middle">MP4</text>
+  </g>
+
+  <!-- claquete / cenas -->
+  <g>
+    <rect x="920" y="86" width="210" height="150" rx="12" fill="#0f172a" stroke="#fdba74" stroke-width="3"/>
+    <rect x="920" y="86" width="210" height="34" rx="12" fill="#1e293b"/>
+    <polygon points="940,120 968,86 996,86 968,120" fill="#f8fafc"/>
+    <polygon points="1010,120 1038,86 1066,86 1038,120" fill="#f8fafc"/>
+    <polygon points="1080,120 1108,86 1130,86 1130,104 1108,120" fill="#f8fafc"/>
+    <text x="944" y="152" font-family="sans-serif" font-size="19" fill="#e2e8f0">CENA 1 · 0,0s</text>
+    <text x="944" y="184" font-family="sans-serif" font-size="19" fill="#e2e8f0">CENA 2 · 7,7s</text>
+    <text x="944" y="216" font-family="sans-serif" font-size="19" fill="#e2e8f0">CENA 3 · 15,4s</text>
+    <polygon points="880,140 880,196 928,168" fill="#ffffff" opacity="0.95"/>
+  </g>
 </svg>
